@@ -1,8 +1,8 @@
 # NV14 – Tự động kiểm kê bài làm HKDN
 
-Script lập danh sách tệp trong các thư mục `nv9`, `nv13`, `nv14` và những thư mục tên `nv` kèm số khác. Mỗi lần chạy lưu báo cáo Markdown và mốc đối chiếu JSON. Lần đầu tạo mốc. Lần sau so sánh nội dung bằng SHA-256 để phân loại tệp thêm, sửa, xóa. Tệp ẩn và liên kết tượng trưng được bỏ qua.
+Script lập danh sách tệp trong các thư mục. Mỗi lần chạy lưu báo cáo Markdown và mốc đối chiếu JSON. Lần đầu tạo mốc. Lần sau so sánh nội dung bằng SHA-256 để phân loại tệp thêm, sửa, xóa. Tệp ẩn và liên kết tượng trưng được bỏ qua.
 
-## Chạy thử trên macOS
+## Chạy thử
 
 Cần Python 3.10 trở lên. Mở Terminal trong thư mục repo, đặt đường dẫn theo máy rồi chạy:
 
